@@ -14,7 +14,3 @@
 ### 📈 GitHub Stats
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=chavely-gonz-ac&show_icons=true&theme=tokyonight)
-
-### 🏆 Featured Projects
-
-- 🧩 [Yu-Gi-Oh! Web API](https://github.com/chavely-gonz-ac/YuGiOh)
